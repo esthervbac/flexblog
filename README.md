@@ -3,7 +3,7 @@
 Landing page responsiva desenvolvida com **HTML5 semântico** e **CSS3**, com foco na aplicação prática das propriedades do **CSS Flexbox** para estruturar cabeçalhos, galerias, tabelas de preços, grades de diferenciais e formulários adaptáveis a diferentes tamanhos de tela.
 Realizado durante o curso de CSS Flexbox da Origamid.
 
-Acesse pelo link:
+Acesse pelo link: https://esthervbac.github.io/flexblog/
 
 ---
 
@@ -60,7 +60,7 @@ flexblog-projeto-final/
 
 2. Acesse a pasta do projeto:
 
-   `cd flexblog-projeto-final`
+`cd flexblog-projeto-final`
 
 3. Abra no navegador:
 
